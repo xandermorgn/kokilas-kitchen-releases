@@ -1,0 +1,12 @@
+{
+  "versionCode": 10100,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/xandermorgn/kokilas-kitchen-releases/releases/download/v1.1.0/kokilas-kitchen-1.1.0.apk",
+  "sha256": "7fc2c7ad0e3a2efdf78e89b4b041b1daed26a66c9ee2f8b021f82a4dfb0c7a50",
+  "minSupportedVersionCode": 10000,
+  "notes": {
+    "en": "Link your own WhatsApp: chats come in by themselves and messages go out from your number. Settings → WhatsApp.",
+    "gu": "તમારું WhatsApp જોડો: ચેટ જાતે આવશે અને મેસેજ તમારા નંબરથી જશે. Settings → WhatsApp.",
+    "hi": "अपना WhatsApp जोड़ें: चैट अपने आप आएंगी और मैसेज आपके नंबर से जाएंगे। Settings → WhatsApp."
+  }
+}
