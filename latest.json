@@ -1,0 +1,12 @@
+{
+  "versionCode": 10200,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/xandermorgn/kokilas-kitchen-releases/releases/download/v1.2.0/kokilas-kitchen-1.2.0.apk",
+  "sha256": "3a3dac2988d3dde7cace438525d533cb2b75a1719870e1e63f1cf8189528f732",
+  "minSupportedVersionCode": 10000,
+  "notes": {
+    "en": "Ask for money now or later: pick a day, or repeat until paid. With WhatsApp linked everything sends by itself, and you can reply in chats. Add your own payment QR in Settings. Smoother scrolling.",
+    "gu": "પૈસા હમણાં કે પછી માંગો: દિવસ પસંદ કરો, અથવા ચૂકવે ત્યાં સુધી ફરી યાદ કરાવો. WhatsApp જોડેલું હોય તો બધું જાતે જાય છે, અને ચેટમાં જવાબ આપી શકો છો. Settings માં તમારો પેમેન્ટ QR ઉમેરો. સ્ક્રોલ વધુ સરળ.",
+    "hi": "पैसे अभी या बाद में माँगें: दिन चुनें, या चुकाने तक फिर याद दिलाएँ। WhatsApp जुड़ा हो तो सब अपने आप जाता है, और चैट में जवाब दे सकते हैं। Settings में अपना पेमेंट QR जोड़ें। स्क्रॉल और आसान।"
+  }
+}
