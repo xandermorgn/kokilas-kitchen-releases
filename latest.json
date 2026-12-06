@@ -1,0 +1,12 @@
+{
+  "versionCode": 10201,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/xandermorgn/kokilas-kitchen-releases/releases/download/v1.2.1/kokilas-kitchen-1.2.1.apk",
+  "sha256": "dfdb0988a634e2b8698cadaa09d8021496d0ad53f51342105dca9e17ed33b079",
+  "minSupportedVersionCode": 10000,
+  "notes": {
+    "en": "The app is now Rishi Riva's Kitchen. Linking WhatsApp works more reliably.",
+    "gu": "એપનું નામ હવે Rishi Riva's Kitchen છે. WhatsApp જોડવું વધુ ભરોસાપાત્ર.",
+    "hi": "ऐप का नाम अब Rishi Riva's Kitchen है। WhatsApp जोड़ना अब और भरोसेमंद।"
+  }
+}
