@@ -1,0 +1,12 @@
+{
+  "versionCode": 10001,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/xandermorgn/kokilas-kitchen-releases/releases/download/v1.0.1/kokilas-kitchen-1.0.1.apk",
+  "sha256": "211908937b2aa3c941a884337e456fab94cd820e70e0fe7a4308c00235756bbe",
+  "minSupportedVersionCode": 10000,
+  "notes": {
+    "en": "The thank-you message now shows the right balance straight after a payment.",
+    "gu": "પૈસા મળ્યા પછી તરત આભાર સંદેશમાં સાચી બાકી રકમ દેખાય છે.",
+    "hi": "पैसे मिलने के तुरंत बाद धन्यवाद संदेश में सही बाकी रकम दिखती है।"
+  }
+}
