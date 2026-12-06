@@ -1,0 +1,12 @@
+{
+  "versionCode": 10400,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/xandermorgn/kokilas-kitchen-releases/releases/download/v1.4.0/kokilas-kitchen-1.4.0.apk",
+  "sha256": "283791bcdb3adc52ff16a3cc6a45f521d896b5303c8fab5027866518a4394139",
+  "minSupportedVersionCode": 10000,
+  "notes": {
+    "en": "Weekly menu: a common menu plus a plan for each weekday; Send menu for today, tomorrow or any day, packages first. Edit or delete everything: orders, payments, costs, stock entries, stock items, packages, chats (hold to delete, with Undo). Works on a second phone with the same login.",
+    "gu": "અઠવાડિયાનું મેનુ: રોજનું મેનુ અને દરેક વાર માટે અલગ મેનુ; આજ, કાલ કે કોઈપણ દિવસનું મેનુ મોકલો, પહેલા પેકેજ. બધું બદલો કે કાઢો: ઓર્ડર, પૈસા, ખર્ચ, સ્ટોક, પેકેજ, ચેટ (દબાવી રાખી કાઢો, પાછું લાવી શકાય). એ જ લોગિનથી બીજા ફોનમાં પણ ચાલે.",
+    "hi": "हफ़्ते का मेनू: रोज़ का मेनू और हर दिन का अलग मेनू; आज, कल या किसी भी दिन का मेनू भेजें, पहले पैकेज। सब कुछ बदलें या हटाएँ: ऑर्डर, पैसे, खर्च, स्टॉक, पैकेज, चैट (दबाकर हटाएँ, वापस ला सकते हैं)। उसी लॉगिन से दूसरे फ़ोन पर भी चले।"
+  }
+}
