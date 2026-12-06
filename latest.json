@@ -1,0 +1,12 @@
+{
+  "versionCode": 10301,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/xandermorgn/kokilas-kitchen-releases/releases/download/v1.3.1/kokilas-kitchen-1.3.1.apk",
+  "sha256": "261e796bb69e01898cd408c25236ba00793293c5b7bcb27cbd2fad1a6ac784db",
+  "minSupportedVersionCode": 10000,
+  "notes": {
+    "en": "Chats now show as clients when the number belongs to a client. The package 'How many' + works. Today's menu lists packages first and hides ₹0 prices.",
+    "gu": "નંબર ગ્રાહકનો હોય તો ચેટ ગ્રાહક તરીકે દેખાય છે. પેકેજનું 'કેટલા' + ચાલે છે. આજના મેનુમાં પહેલા પેકેજ, ₹0 ભાવ દેખાતો નથી.",
+    "hi": "नंबर ग्राहक का हो तो चैट ग्राहक के रूप में दिखती है। पैकेज का 'कितने' + चलता है। आज के मेनू में पहले पैकेज, ₹0 दाम नहीं दिखता।"
+  }
+}
