@@ -1,0 +1,31 @@
+# Lives in the PUBLIC kokilas-kitchen-releases repo (.github/workflows/publish.yml).
+# When the private build pushes a tag vX.Y.Z (with the APK + latest.json on the "drop" branch), this creates the
+# GitHub Release with this repo's own token and refreshes the status page on GitHub Pages. No outside secrets.
+name: publish
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref }}' }
+      - name: GitHub Release with the APK and latest.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" "kokilas-kitchen-${V}.apk" latest.json \
+            --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --notes "Kokila's Kitchen $GITHUB_REF_NAME"
+      - name: Status page
+        run: |
+          mkdir -p site && cp -r status/* site/ 2>/dev/null || true
+          [ -f site/index.html ] || echo "<h1>Kokila's Kitchen</h1>" > site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - uses: actions/deploy-pages@v4

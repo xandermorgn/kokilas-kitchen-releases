@@ -1,0 +1,12 @@
+{
+  "versionCode": 10500,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/xandermorgn/kokilas-kitchen-releases/releases/download/v1.5.0/kokilas-kitchen-1.5.0.apk",
+  "sha256": "ae4bf003d5da4b5016bcaddfed96e2a33bb7398fe94b35e474c3cd78f7cadf44",
+  "minSupportedVersionCode": 10000,
+  "notes": {
+    "en": "Meal times: pick Breakfast, Lunch or Dinner on every order; Kitchen shows each meal separately with its own cooking list. Change your meal times in Settings. Edit and delete buttons on clients, orders, payments, costs, stock, categories, reports and chats.",
+    "gu": "જમવાનો સમય: દરેક ઓર્ડરમાં નાસ્તો, બપોર કે રાતનું જમણ પસંદ કરો; કિચનમાં દરેક જમણ અલગ દેખાય, પોતાની રસોઈ યાદી સાથે. સેટિંગ્સમાં સમય બદલો. ગ્રાહક, ઓર્ડર, પૈસા, ખર્ચ, સ્ટોક, કેટેગરી, રિપોર્ટ અને ચેટમાં બદલવા અને કાઢવાના બટન.",
+    "hi": "खाने का समय: हर ऑर्डर में नाश्ता, दोपहर या रात का खाना चुनें; किचन में हर खाना अलग दिखे, अपनी पकाने की सूची के साथ। सेटिंग्स में समय बदलें। ग्राहक, ऑर्डर, पैसे, खर्च, स्टॉक, कैटेगरी, रिपोर्ट और चैट में बदलने और हटाने के बटन।"
+  }
+}
